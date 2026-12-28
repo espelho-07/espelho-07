@@ -18,7 +18,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/B.Tech_CSE-Darshan_University-18181b?style=flat-square&labelColor=09090b&color=27272a" alt="Darshan University" />
-  <img src="https://img.shields.io/badge/Status-Open_to_Build-fafafa?style=flat-square&labelColor=09090b&color=27272a" alt="Open to Build" />
+  <a href="https://darpanparmar.me"><img src="https://img.shields.io/badge/Portfolio-darpanparmar.me-fafafa?style=flat-square&labelColor=09090b&color=27272a" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=espelho-07&label=Profile_Views&color=27272a&labelColor=09090b&style=flat-square" alt="Profile Views" />
 </p>
 
@@ -37,6 +37,17 @@
 ### Selected Work
 
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <p><sub>FEATURED HIGHLIGHT</sub></p>
+      <h3><a href="https://beta.civil-engineering-calculators.com/">Civil Engineering Calculators ↗</a></h3>
+      <p>A comprehensive suite of 40+ civil engineering &amp; construction calculators built with a clean, fast utility interface — live in beta.</p>
+      <a href="https://beta.civil-engineering-calculators.com/"><img src="https://img.shields.io/badge/LIVE_BETA-fafafa?style=flat-square&logo=vercel&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Live Beta" /></a>
+      <img src="https://img.shields.io/badge/React-18181b?style=flat-square" alt="React" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square" alt="Tailwind CSS" />
+      <img src="https://img.shields.io/badge/40%2B_Calculators-18181b?style=flat-square" alt="40+ Calculators" />
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/SplitTrip">Kith (SplitTrip)</a> &nbsp;<sup><a href="https://github.com/espelho-07/splittrip-web-app">web ↗</a></sup></h4>
@@ -180,6 +191,14 @@
 ### Connect
 
 <p align="left">
+  <a href="https://darpanparmar.me">
+    <img src="https://img.shields.io/badge/Portfolio-darpanparmar.me-18181b?style=flat-square&logo=googlechrome&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Portfolio" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/darpan-parmar-844a52321">
+    <img src="https://img.shields.io/badge/LinkedIn-darpan--parmar-18181b?style=flat-square&logo=linkedin&logoColor=fafafa&labelColor=09090b&color=27272a" alt="LinkedIn" />
+  </a>
+  &nbsp;
   <a href="mailto:darpanparmar1707@gmail.com">
     <img src="https://img.shields.io/badge/Email-darpanparmar1707%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Email" />
   </a>
@@ -187,7 +206,6 @@
   <a href="https://github.com/espelho-07">
     <img src="https://img.shields.io/badge/GitHub-espelho--07-18181b?style=flat-square&logo=github&logoColor=fafafa&labelColor=09090b&color=27272a" alt="GitHub" />
   </a>
-  <!-- SOCIAL_LINKS_PLACEHOLDER: Add LinkedIn, X/Twitter, and Portfolio badges here once URLs are provided -->
 </p>
 
 <br>
