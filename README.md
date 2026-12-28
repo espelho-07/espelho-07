@@ -1,91 +1,197 @@
 <div align="center">
 
-# `// INITIATING_BOOT_SEQUENCE...`
-### `> USER: DARPAN PARMAR [AUTHENTICATED]`
+<!-- HERO HEADER -->
+<img
+  src="https://capsule-render.vercel.app/api?type=rect&color=09090b&height=150&section=header&text=Darpan%20Parmar&fontSize=44&fontColor=fafafa&fontAlignY=44&desc=AI-Native%20Full-Stack%20%26%20Mobile%20Engineer&descAlignY=68&descSize=16&descColor=a1a1aa&animation=fadeIn"
+  alt="Darpan Parmar — AI-Native Full-Stack & Mobile Engineer"
+  width="100%"
+/>
+
+<a href="https://github.com/espelho-07">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=15&duration=3200&pause=1600&color=A1A1AA&center=true&vCenter=true&width=640&height=30&lines=Building+offline-first+apps%2C+AI+tools%2C+and+full-stack+platforms.;TypeScript+%C2%B7+Flutter+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+.NET;Execution+%3E+Perfection+%E2%80%94+shipping+real+software+fast."
+    alt="Typing tagline"
+  />
+</a>
 
 <br>
 
-<img src="https://komarev.com/ghpvc/?username=espelho-07&label=SYSTEM_PINGS&color=000000&style=for-the-badge&logo=github" alt="Profile Views" />
-
-<br><br>
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&pause=1000&color=00FF41&center=true&vCenter=true&width=600&lines=%3E+I+build+the+future.;%3E+AI-Native+Developer.;%3E+Execution+%3E+Perfection.;%3E+Startup+Founder+Mindset." alt="Typing SVG" />
+<p align="center">
+  <img src="https://img.shields.io/badge/B.Tech_CSE-Darshan_University-18181b?style=flat-square&labelColor=09090b&color=27272a" alt="Darshan University" />
+  <img src="https://img.shields.io/badge/Status-Open_to_Build-fafafa?style=flat-square&labelColor=09090b&color=27272a" alt="Open to Build" />
+  <img src="https://komarev.com/ghpvc/?username=espelho-07&label=Profile_Views&color=27272a&labelColor=09090b&style=flat-square" alt="Profile Views" />
+</p>
 
 </div>
 
-<br>
+---
 
-## 🧠 `// NEURAL_WIRING (WHO AM I)`
+### About
 
 > *"I don't just write code. I build leverage."*
 
-I'm a 2nd-year CSE undergrad at Darshan University, but that's just the academic tag. In reality, I am a builder, an experimenter, and an AI-native developer. I refuse to get stuck in tutorial hell. I learn by breaking things, reading docs, and shipping fast.
-
-**AI is my co-pilot, not my replacement.** I use AI to code faster, think smarter, and build at the speed of thought.
+2nd-year Computer Science undergrad at **Darshan University**, focused on shipping practical products across web, mobile, and applied AI. I skip tutorial loops—I learn by architecting real systems, breaking things, reading docs, and shipping fast with AI as a force multiplier.
 
 ---
 
-## ⚡ `// WHAT_IM_BUILDING (CURRENT EXPERIMENTS)`
+### Selected Work
 
-I experiment across domains. Here are some of the raw executions straight from my digital lab:
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/espelho-07/SplitTrip">Kith (SplitTrip)</a> &nbsp;<sup><a href="https://github.com/espelho-07/splittrip-web-app">web ↗</a></sup></h4>
+      <p>Offline-first group travel &amp; expense-sharing engine with 4-layer cascade P2P + mutual QR sync and integer paise math.</p>
+      <img src="https://img.shields.io/badge/Flutter-18181b?style=flat-square" alt="Flutter" />
+      <img src="https://img.shields.io/badge/Dart-18181b?style=flat-square" alt="Dart" />
+      <img src="https://img.shields.io/badge/Next.js-18181b?style=flat-square" alt="Next.js" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/espelho-07/SIH">HealthConnect (SIH26133)</a></h4>
+      <p>Full-stack public healthcare platform for care continuity, closed-loop referrals, and resource intelligence.</p>
+      <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/React-18181b?style=flat-square" alt="React" />
+      <img src="https://img.shields.io/badge/Node.js-18181b?style=flat-square" alt="Node.js" />
+      <img src="https://img.shields.io/badge/MongoDB-18181b?style=flat-square" alt="MongoDB" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/espelho-07/careflow-ai">CareFlow AI</a></h4>
+      <p>AI-powered smart patient intake and clinical assistant UI built for the Google Gemma 4 Hackathon.</p>
+      <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/AI_Intake-18181b?style=flat-square" alt="AI Intake" />
+      <img src="https://img.shields.io/badge/Gemma_4-18181b?style=flat-square" alt="Gemma 4" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/espelho-07/TransitOps-Smart-Transport-Operations-Platform">TransitOps</a></h4>
+      <p>Centralized fleet &amp; logistics operations platform for vehicles, drivers, dispatch, maintenance, fuel logs, and expenses.</p>
+      <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" alt="JavaScript" />
+      <img src="https://img.shields.io/badge/Full_Stack-18181b?style=flat-square" alt="Full Stack" />
+      <img src="https://img.shields.io/badge/Operations-18181b?style=flat-square" alt="Operations" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/espelho-07/Restaurant-POS-System---Insights-Local-Machine">AI Restaurant Copilot</a></h4>
+      <p>Hospitality intelligence platform combining revenue optimization, voice-based order taking, and POS order workflows.</p>
+      <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Voice_AI-18181b?style=flat-square" alt="Voice AI" />
+      <img src="https://img.shields.io/badge/POS-18181b?style=flat-square" alt="POS" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/espelho-07/nse-equities-ai-predictor">Equity·AI Pro</a></h4>
+      <p>Machine learning decision-support and next-day close price forecasting system for National Stock Exchange (NSE) equities.</p>
+      <img src="https://img.shields.io/badge/Python-18181b?style=flat-square" alt="Python" />
+      <img src="https://img.shields.io/badge/Scikit--Learn-18181b?style=flat-square" alt="Scikit-Learn" />
+      <img src="https://img.shields.io/badge/Streamlit-18181b?style=flat-square" alt="Streamlit" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/espelho-07/LifeOs-Mobile">LifeOS Mobile</a></h4>
+      <p>Native Android productivity suite with tasks, alarms, goals, habit streaks, and a multi-calendar Panchang engine.</p>
+      <img src="https://img.shields.io/badge/Kotlin-18181b?style=flat-square" alt="Kotlin" />
+      <img src="https://img.shields.io/badge/Jetpack_Compose-18181b?style=flat-square" alt="Jetpack Compose" />
+      <img src="https://img.shields.io/badge/Android-18181b?style=flat-square" alt="Android" />
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/espelho-07/Meeting-Of-Minutes">Meeting-Of-Minutes</a></h4>
+      <p>Structured Minutes of Meeting tracking system engineered with a robust .NET / C# backend architecture.</p>
+      <img src="https://img.shields.io/badge/C%23-18181b?style=flat-square" alt="C#" />
+      <img src="https://img.shields.io/badge/.NET-18181b?style=flat-square" alt=".NET" />
+      <img src="https://img.shields.io/badge/Backend-18181b?style=flat-square" alt="Backend" />
+    </td>
+  </tr>
+</table>
 
-*   🤖 **[Restaurant AI Copilot](https://github.com/espelho-07/restaurant-ai-copilot)**: Bringing AI into the hospitality space. Experimenting with how machines can take over friction in operations.
-*   🏗️ **[Civil Construction Calculator](https://github.com/espelho-07/Civil-Construction-Calculator)**: A massive utility suite of 40+ calculators built entirely in **React + Tailwind**. Scalable UI, pure logic.
-*   ⏱️ **[MOM System](https://github.com/espelho-07/Meeting-Of-Minutes-MOM-)**: Meeting of Minutes architecture built in **.NET**. Solving real-world tracking problems with robust backend systems.
-*   ⚔️ **[Odoo X GCET Hackathon](https://github.com/espelho-07/odoo-hackathon)**: Building under intense pressure. My team submission where sleep is nothing and shipping is everything.
+<p align="right"><sub><a href="https://github.com/espelho-07?tab=repositories">View all repositories →</a></sub></p>
 
 ---
 
-## 🛠️ `// TOOLS_I_BEND_TO_MY_WILL`
+### Core Stack
 
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=react,tailwind,ts,js,nodejs,express,mongodb,mysql,dotnet,c,cpp,python,git,github,vscode,figma&theme=dark&perline=8" />
+<p align="left">
+  <img
+    src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,mongodb,mysql,dotnet,cs,dart,flutter,kotlin,python,c,cpp,git,github,vscode,figma&theme=dark&perline=11"
+    alt="Tech stack icons"
+  />
+</p>
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Web & APIs** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, .NET / C#, MongoDB, MySQL |
+| **Mobile** | Flutter (Dart), Kotlin, Jetpack Compose, Offline-First & P2P Sync |
+| **AI, Data & Core** | Python, Jupyter, Scikit-Learn, Streamlit, C, C++, Data Structures |
+
+---
+
+### Activity
+
+<div align="center">
+  <a href="https://github.com/espelho-07">
+    <img
+      src="https://github-readme-stats-eight-theta.vercel.app/api?username=espelho-07&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=09090b&title_color=fafafa&icon_color=a1a1aa&text_color=d4d4d8"
+      alt="GitHub Stats"
+      width="49%"
+    />
+  </a>
+  <a href="https://github.com/espelho-07">
+    <img
+      src="https://streak-stats.demolab.com/?user=espelho-07&hide_border=true&background=09090b&border=27272a&stroke=27272a&ring=fafafa&fire=fafafa&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a"
+      alt="GitHub Streak"
+      width="49%"
+    />
+  </a>
 </div>
 
 <br>
 
-*I don't memorize syntax; I master problem-solving. My true stack is [Curiosity + AI + Execution].*
-
----
-
-## 📟 `// TELEMETRY_DATA (SYSTEM STATS)`
-
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=espelho-07&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0a0a0a&title_color=00FF41&icon_color=00FF41&text_color=C9D1D9" alt="GitHub Stats" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=espelho-07&hide_border=true&background=0a0a0a&ring=00FF41&fire=00FF41&currStreakNum=ffffff&currStreakLabel=00FF41&sideNums=ffffff&sideLabels=00FF41&dates=C9D1D9" alt="GitHub Streak" width="48%" />
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=espelho-07&bg_color=09090b&color=a1a1aa&line=fafafa&point=fafafa&area=true&area_color=27272a&hide_border=true&radius=6&height=260"
+    alt="Contribution Activity Graph"
+    width="100%"
+  />
 </div>
 
 <br>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/espelho-07/espelho-07/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/espelho-07/espelho-07/output/github-contribution-grid-snake.svg">
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/espelho-07/espelho-07/output/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/espelho-07/espelho-07/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/espelho-07/espelho-07/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/espelho-07/espelho-07/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </p>
 
 ---
 
-## 🏴‍☠️ `// THE_BUILDERS_MANIFESTO`
+### Principles
 
 ```text
-1. Execution > Perfection.
-2. If it takes too long to learn manually, automate the learning with AI.
-3. Tutorials are safe. Building is dangerous. I choose dangerous.
-4. Not perfect yet, par I'm dangerous with execution.
+01. Execution > Perfection.
+02. Learn by shipping real systems, not chasing tutorials.
+03. Use AI as leverage to build faster and think clearer.
+04. Keep systems simple, offline-capable, and dependable.
 ```
 
 ---
 
-## 📡 `// ESTABLISH_CONNECTION`
+### Connect
 
-<div align="left">
+<p align="left">
   <a href="mailto:darpanparmar1707@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-00FF41?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-darpanparmar1707%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Email" />
   </a>
-</div>
+  &nbsp;
+  <a href="https://github.com/espelho-07">
+    <img src="https://img.shields.io/badge/GitHub-espelho--07-18181b?style=flat-square&logo=github&logoColor=fafafa&labelColor=09090b&color=27272a" alt="GitHub" />
+  </a>
+  <!-- SOCIAL_LINKS_PLACEHOLDER: Add LinkedIn, X/Twitter, and Portfolio badges here once URLs are provided -->
+</p>
 
 <br>
 
-<p align="right"><i>// END OF TRANSMISSION.</i></p>
+<p align="center">
+  <sub>Minimal Editorial · Built by Darpan Parmar · Updated via GitHub Actions</sub>
+</p>
