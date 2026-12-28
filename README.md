@@ -49,13 +49,7 @@
       <p><sub>FLAGSHIP RELEASE &nbsp;·&nbsp; LIVE IN BETA</sub></p>
       <h3><a href="https://beta.civil-engineering-calculators.com/">Civil Engineering Calculators ↗</a></h3>
       <p>A fast, modern utility suite featuring <b>40+ civil engineering &amp; construction calculators</b> designed for accurate estimation and clean day-to-day workflows on site and in the classroom.</p>
-      <p>
-        <a href="https://beta.civil-engineering-calculators.com/"><img src="https://img.shields.io/badge/LIVE_BETA-beta.civil--engineering--calculators.com-fafafa?style=flat-square&logo=vercel&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Open Live Beta" /></a>
-        &nbsp;
-        <img src="https://img.shields.io/badge/React-18181b?style=flat-square" alt="React" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/40%2B_Tools-18181b?style=flat-square" alt="40+ Tools" />
-      </p>
+      <p><a href="https://beta.civil-engineering-calculators.com/"><img src="https://img.shields.io/badge/VIEW_LIVE_%E2%86%97-beta.civil--engineering--calculators.com-fafafa?style=flat-square&logo=vercel&logoColor=fafafa&labelColor=09090b&color=27272a" alt="View Live Beta" /></a> &nbsp; <img src="https://img.shields.io/badge/React-18181b?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/40%2B_Tools-18181b?style=flat-square" alt="40+ Tools" /></p>
     </td>
   </tr>
 </table>
@@ -69,17 +63,12 @@
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/SplitTrip">Kith (SplitTrip)</a> &nbsp;<sub><a href="https://github.com/espelho-07/splittrip-web-app">web ↗</a></sub></h4>
       <p>Offline-first group travel &amp; expense-sharing engine with 4-layer cascade P2P sync, mutual QR pairing, and exact integer paise math.</p>
-      <img src="https://img.shields.io/badge/Flutter-18181b?style=flat-square" alt="Flutter" />
-      <img src="https://img.shields.io/badge/Dart-18181b?style=flat-square" alt="Dart" />
-      <img src="https://img.shields.io/badge/Next.js-18181b?style=flat-square" alt="Next.js" />
+      <p><a href="https://splittrip-web-app.vercel.app"><img src="https://img.shields.io/badge/VIEW_LIVE_%E2%86%97-fafafa?style=flat-square&logo=vercel&logoColor=09090b&color=fafafa" alt="View Live" /></a> &nbsp; <img src="https://img.shields.io/badge/Flutter-18181b?style=flat-square" alt="Flutter" /> <img src="https://img.shields.io/badge/Dart-18181b?style=flat-square" alt="Dart" /> <img src="https://img.shields.io/badge/Next.js-18181b?style=flat-square" alt="Next.js" /></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/SIH">HealthConnect (SIH26133)</a></h4>
       <p>Full-stack public healthcare platform enabling care continuity, closed-loop referrals, and hospital resource intelligence.</p>
-      <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/React-18181b?style=flat-square" alt="React" />
-      <img src="https://img.shields.io/badge/Node.js-18181b?style=flat-square" alt="Node.js" />
-      <img src="https://img.shields.io/badge/MongoDB-18181b?style=flat-square" alt="MongoDB" />
+      <p><a href="https://healthconnect-lyart.vercel.app"><img src="https://img.shields.io/badge/VIEW_LIVE_%E2%86%97-fafafa?style=flat-square&logo=vercel&logoColor=09090b&color=fafafa" alt="View Live" /></a> &nbsp; <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/badge/React-18181b?style=flat-square" alt="React" /> <img src="https://img.shields.io/badge/Node.js-18181b?style=flat-square" alt="Node.js" /> <img src="https://img.shields.io/badge/MongoDB-18181b?style=flat-square" alt="MongoDB" /></p>
     </td>
   </tr>
   <tr>
@@ -102,9 +91,7 @@
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/Restaurant-POS-System---Insights-Local-Machine">AI Restaurant Copilot</a></h4>
       <p>Hospitality intelligence platform combining voice-assisted order taking, POS workflows, and revenue optimization insights.</p>
-      <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" />
-      <img src="https://img.shields.io/badge/Voice_AI-18181b?style=flat-square" alt="Voice AI" />
-      <img src="https://img.shields.io/badge/POS-18181b?style=flat-square" alt="POS" />
+      <p><a href="https://restaurant-ai-copilot.vercel.app/"><img src="https://img.shields.io/badge/VIEW_LIVE_%E2%86%97-fafafa?style=flat-square&logo=vercel&logoColor=09090b&color=fafafa" alt="View Live" /></a> &nbsp; <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" /> <img src="https://img.shields.io/badge/Voice_AI-18181b?style=flat-square" alt="Voice AI" /> <img src="https://img.shields.io/badge/POS-18181b?style=flat-square" alt="POS" /></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/nse-equities-ai-predictor">Equity·AI Pro</a></h4>
