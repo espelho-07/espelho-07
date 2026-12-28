@@ -1,20 +1,11 @@
 <div align="center">
 
-<!-- HERO HEADER -->
-<img
-  src="https://capsule-render.vercel.app/api?type=rect&color=09090b&height=160&section=header&text=Darpan%20Parmar&fontSize=46&fontColor=fafafa&fontAlignY=43&desc=Full-Stack%2C%20Mobile%20%26%20Applied%20AI%20Engineer%20%C2%B7%20Darshan%20University&descAlignY=69&descSize=14&descColor=a1a1aa"
-  alt="Darpan Parmar — Full-Stack, Mobile & Applied AI Engineer"
-  width="100%"
-/>
-
+<!-- SELF-HOSTED HERO BANNER (ZERO THIRD-PARTY DOWNTIME) -->
 <a href="https://darpanparmar.me">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3400&pause=1600&color=A1A1AA&center=true&vCenter=true&width=640&height=28&lines=3rd-Year+B.Tech+CSE+%C2%B7+Building+%26+shipping+production+software.;Offline-first+mobile+apps%2C+AI+workflows%2C+and+full-stack+web+platforms.;TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+.NET"
-    alt="Role and stack summary"
-  />
+  <img src="./assets/hero.svg" alt="Darpan Parmar — Full-Stack, Mobile &amp; Applied AI Engineer" width="100%" />
 </a>
 
-<br>
+<br><br>
 
 <p align="center">
   <a href="https://darpanparmar.me"><img src="https://img.shields.io/badge/Portfolio-darpanparmar.me-fafafa?style=flat-square&labelColor=09090b&color=27272a" alt="Portfolio" /></a>
@@ -23,7 +14,7 @@
   &nbsp;
   <a href="mailto:darpanparmar1707@gmail.com"><img src="https://img.shields.io/badge/Email-darpanparmar1707%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Email" /></a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=espelho-07&label=Views&color=27272a&labelColor=09090b&style=flat-square" alt="Profile Views" />
+  <a href="https://github.com/espelho-07"><img src="https://img.shields.io/badge/GitHub-espelho--07-18181b?style=flat-square&logo=github&logoColor=fafafa&labelColor=09090b&color=27272a" alt="GitHub" /></a>
 </p>
 
 </div>
@@ -35,8 +26,8 @@
 <table>
   <tr>
     <td width="60%" valign="top">
-      <p><b>3rd-Year B.Tech CSE student at Darshan University</b> building real, end-to-end software across web, mobile, and applied AI.</p>
-      <p>I focus on clean architecture, fast execution, and practical utility — turning rough ideas into shipped products with offline-first design, strong UI craft, and AI-accelerated engineering.</p>
+      <p><b>Third-year B.Tech CSE student at Darshan University</b> building real, end-to-end software across web, mobile, and applied AI.</p>
+      <p>I care about clean architecture, reliable execution, and practical utility — turning rough ideas into shipped products with offline-first design, crisp interfaces, and AI-accelerated engineering.</p>
     </td>
     <td width="40%" valign="top">
       <p><sub><b>CURRENT FOCUS</b></sub></p>
@@ -167,30 +158,13 @@
 ### Activity & Telemetry
 
 <div align="center">
-  <a href="https://github.com/espelho-07">
-    <img
-      src="https://github-readme-stats-eight-theta.vercel.app/api?username=espelho-07&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=09090b&title_color=fafafa&icon_color=a1a1aa&text_color=d4d4d8"
-      alt="GitHub Stats"
-      width="49%"
-    />
-  </a>
-  <a href="https://github.com/espelho-07">
-    <img
-      src="https://streak-stats.demolab.com/?user=espelho-07&hide_border=true&background=09090b&border=27272a&stroke=27272a&ring=fafafa&fire=fafafa&currStreakNum=fafafa&sideNums=fafafa&currStreakLabel=a1a1aa&sideLabels=a1a1aa&dates=71717a"
-      alt="GitHub Streak"
-      width="49%"
-    />
-  </a>
+  <img src="./assets/stats-dashboard.svg" alt="GitHub Contributions, Streak, and Language Breakdown" width="100%" />
 </div>
 
 <br>
 
 <div align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=espelho-07&bg_color=09090b&color=a1a1aa&line=fafafa&point=fafafa&area=true&area_color=27272a&hide_border=true&radius=6&height=250"
-    alt="Contribution Activity Graph"
-    width="100%"
-  />
+  <img src="./assets/activity-graph.svg" alt="52-week weekly contribution activity graph" width="100%" />
 </div>
 
 <br>
@@ -238,8 +212,4 @@
 
 <br>
 
-<img
-  src="https://capsule-render.vercel.app/api?type=rect&color=09090b&height=36&section=footer&text=Darpan%20Parmar%20%C2%B7%20Darshan%20University&fontSize=11&fontColor=71717a&fontAlignY=52"
-  alt="Footer"
-  width="100%"
-/>
+<img src="./assets/footer.svg" alt="Darpan Parmar footer" width="100%" />

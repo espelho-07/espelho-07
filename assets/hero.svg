@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-label="Darpan Parmar — Full-Stack, Mobile &amp; Applied AI Engineer">
+  <defs>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#27272a" opacity="0.55" />
+    </pattern>
+    <radialGradient id="topGlow" cx="50%" cy="0%" r="70%">
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="1199" height="235" rx="14" fill="#09090b" stroke="#27272a" />
+  <rect x="1" y="1" width="1198" height="234" rx="13" fill="url(#dotGrid)" />
+  <rect x="1" y="1" width="1198" height="234" rx="13" fill="url(#topGlow)" />
+
+  <!-- Eyebrow -->
+  <text x="56" y="64" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="1.6">DARSHAN UNIVERSITY · 3RD-YEAR B.TECH CSE · INDIA</text>
+
+  <!-- Availability pill -->
+  <g transform="translate(888, 43)">
+    <rect width="256" height="30" rx="15" fill="#101013" stroke="#27272a" />
+    <circle cx="18" cy="15" r="4" fill="#fafafa" />
+    <text x="32" y="19.5" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="12" font-weight="500">Available for internships &amp; collabs</text>
+  </g>
+
+  <!-- Name -->
+  <text x="56" y="132" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.6">Darpan Parmar</text>
+
+  <!-- Positioning -->
+  <text x="56" y="168" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="18" font-weight="400">Full-Stack, Mobile &amp; Applied AI Engineer — shipping real software end-to-end.</text>
+
+  <!-- Subtle bottom metadata strip -->
+  <line x1="56" y1="194" x2="1144" y2="194" stroke="#1c1c20" />
+  <text x="56" y="216" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">@espelho-07  ·  2,186 contributions (12m)  ·  64 repos  ·  35d peak streak</text>
+  <text x="1144" y="216" text-anchor="end" fill="#71717a" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">darpanparmar.me</text>
+</svg>
