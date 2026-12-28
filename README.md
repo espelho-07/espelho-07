@@ -2,63 +2,91 @@
 
 <!-- HERO HEADER -->
 <img
-  src="https://capsule-render.vercel.app/api?type=rect&color=09090b&height=150&section=header&text=Darpan%20Parmar&fontSize=44&fontColor=fafafa&fontAlignY=44&desc=AI-Native%20Full-Stack%20%26%20Mobile%20Engineer&descAlignY=68&descSize=16&descColor=a1a1aa&animation=fadeIn"
-  alt="Darpan Parmar — AI-Native Full-Stack & Mobile Engineer"
+  src="https://capsule-render.vercel.app/api?type=rect&color=09090b&height=160&section=header&text=Darpan%20Parmar&fontSize=46&fontColor=fafafa&fontAlignY=43&desc=Full-Stack%2C%20Mobile%20%26%20Applied%20AI%20Engineer%20%C2%B7%20Darshan%20University&descAlignY=69&descSize=14&descColor=a1a1aa"
+  alt="Darpan Parmar — Full-Stack, Mobile & Applied AI Engineer"
   width="100%"
 />
 
-<a href="https://github.com/espelho-07">
+<a href="https://darpanparmar.me">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=15&duration=3200&pause=1600&color=A1A1AA&center=true&vCenter=true&width=640&height=30&lines=Building+offline-first+apps%2C+AI+tools%2C+and+full-stack+platforms.;TypeScript+%C2%B7+Flutter+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+.NET;Execution+%3E+Perfection+%E2%80%94+shipping+real+software+fast."
-    alt="Typing tagline"
+    src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3400&pause=1600&color=A1A1AA&center=true&vCenter=true&width=640&height=28&lines=3rd-Year+B.Tech+CSE+%C2%B7+Building+%26+shipping+production+software.;Offline-first+mobile+apps%2C+AI+workflows%2C+and+full-stack+web+platforms.;TypeScript+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Flutter+%C2%B7+Kotlin+%C2%B7+Python+%C2%B7+.NET"
+    alt="Role and stack summary"
   />
 </a>
 
 <br>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/B.Tech_CSE-Darshan_University-18181b?style=flat-square&labelColor=09090b&color=27272a" alt="Darshan University" />
   <a href="https://darpanparmar.me"><img src="https://img.shields.io/badge/Portfolio-darpanparmar.me-fafafa?style=flat-square&labelColor=09090b&color=27272a" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=espelho-07&label=Profile_Views&color=27272a&labelColor=09090b&style=flat-square" alt="Profile Views" />
+  &nbsp;
+  <a href="https://www.linkedin.com/in/darpan-parmar-844a52321"><img src="https://img.shields.io/badge/LinkedIn-Connect-18181b?style=flat-square&logo=linkedin&logoColor=fafafa&labelColor=09090b&color=27272a" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:darpanparmar1707@gmail.com"><img src="https://img.shields.io/badge/Email-darpanparmar1707%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Email" /></a>
+  &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=espelho-07&label=Views&color=27272a&labelColor=09090b&style=flat-square" alt="Profile Views" />
 </p>
 
 </div>
 
 ---
 
-### About
-
-> *"I don't just write code. I build leverage."*
-
-2nd-year Computer Science undergrad at **Darshan University**, focused on shipping practical products across web, mobile, and applied AI. I skip tutorial loops—I learn by architecting real systems, breaking things, reading docs, and shipping fast with AI as a force multiplier.
-
----
-
-### Selected Work
+### Overview
 
 <table>
   <tr>
-    <td colspan="2" valign="top">
-      <p><sub>FEATURED HIGHLIGHT</sub></p>
-      <h3><a href="https://beta.civil-engineering-calculators.com/">Civil Engineering Calculators ↗</a></h3>
-      <p>A comprehensive suite of 40+ civil engineering &amp; construction calculators built with a clean, fast utility interface — live in beta.</p>
-      <a href="https://beta.civil-engineering-calculators.com/"><img src="https://img.shields.io/badge/LIVE_BETA-fafafa?style=flat-square&logo=vercel&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Live Beta" /></a>
-      <img src="https://img.shields.io/badge/React-18181b?style=flat-square" alt="React" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square" alt="Tailwind CSS" />
-      <img src="https://img.shields.io/badge/40%2B_Calculators-18181b?style=flat-square" alt="40+ Calculators" />
+    <td width="60%" valign="top">
+      <p><b>3rd-Year B.Tech CSE student at Darshan University</b> building real, end-to-end software across web, mobile, and applied AI.</p>
+      <p>I focus on clean architecture, fast execution, and practical utility — turning rough ideas into shipped products with offline-first design, strong UI craft, and AI-accelerated engineering.</p>
+    </td>
+    <td width="40%" valign="top">
+      <p><sub><b>CURRENT FOCUS</b></sub></p>
+      <p>
+        &#9656; Live beta: <b>Civil Engineering Calculators</b><br>
+        &#9656; Offline-first P2P sync: <b>Kith (SplitTrip)</b><br>
+        &#9656; Applied AI &amp; full-stack product systems<br>
+        &#9656; Open to internships &amp; collaborations
+      </p>
     </td>
   </tr>
+</table>
+
+---
+
+### Featured Highlight
+
+<table>
+  <tr>
+    <td width="100%" valign="top">
+      <p><sub>FLAGSHIP RELEASE &nbsp;·&nbsp; LIVE IN BETA</sub></p>
+      <h3><a href="https://beta.civil-engineering-calculators.com/">Civil Engineering Calculators ↗</a></h3>
+      <p>A fast, modern utility suite featuring <b>40+ civil engineering &amp; construction calculators</b> designed for accurate estimation and clean day-to-day workflows on site and in the classroom.</p>
+      <p>
+        <a href="https://beta.civil-engineering-calculators.com/"><img src="https://img.shields.io/badge/LIVE_BETA-beta.civil--engineering--calculators.com-fafafa?style=flat-square&logo=vercel&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Open Live Beta" /></a>
+        &nbsp;
+        <img src="https://img.shields.io/badge/React-18181b?style=flat-square" alt="React" />
+        <img src="https://img.shields.io/badge/Tailwind_CSS-18181b?style=flat-square" alt="Tailwind CSS" />
+        <img src="https://img.shields.io/badge/40%2B_Tools-18181b?style=flat-square" alt="40+ Tools" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+---
+
+### Selected Projects
+
+<table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/espelho-07/SplitTrip">Kith (SplitTrip)</a> &nbsp;<sup><a href="https://github.com/espelho-07/splittrip-web-app">web ↗</a></sup></h4>
-      <p>Offline-first group travel &amp; expense-sharing engine with 4-layer cascade P2P + mutual QR sync and integer paise math.</p>
+      <h4><a href="https://github.com/espelho-07/SplitTrip">Kith (SplitTrip)</a> &nbsp;<sub><a href="https://github.com/espelho-07/splittrip-web-app">web ↗</a></sub></h4>
+      <p>Offline-first group travel &amp; expense-sharing engine with 4-layer cascade P2P sync, mutual QR pairing, and exact integer paise math.</p>
       <img src="https://img.shields.io/badge/Flutter-18181b?style=flat-square" alt="Flutter" />
       <img src="https://img.shields.io/badge/Dart-18181b?style=flat-square" alt="Dart" />
       <img src="https://img.shields.io/badge/Next.js-18181b?style=flat-square" alt="Next.js" />
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/SIH">HealthConnect (SIH26133)</a></h4>
-      <p>Full-stack public healthcare platform for care continuity, closed-loop referrals, and resource intelligence.</p>
+      <p>Full-stack public healthcare platform enabling care continuity, closed-loop referrals, and hospital resource intelligence.</p>
       <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" />
       <img src="https://img.shields.io/badge/React-18181b?style=flat-square" alt="React" />
       <img src="https://img.shields.io/badge/Node.js-18181b?style=flat-square" alt="Node.js" />
@@ -68,30 +96,30 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/careflow-ai">CareFlow AI</a></h4>
-      <p>AI-powered smart patient intake and clinical assistant UI built for the Google Gemma 4 Hackathon.</p>
+      <p>Smart patient intake and clinical assistant interface engineered for speed, trust, and accessibility — Google Gemma 4 Hackathon.</p>
       <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" />
       <img src="https://img.shields.io/badge/AI_Intake-18181b?style=flat-square" alt="AI Intake" />
       <img src="https://img.shields.io/badge/Gemma_4-18181b?style=flat-square" alt="Gemma 4" />
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/TransitOps-Smart-Transport-Operations-Platform">TransitOps</a></h4>
-      <p>Centralized fleet &amp; logistics operations platform for vehicles, drivers, dispatch, maintenance, fuel logs, and expenses.</p>
+      <p>End-to-end fleet &amp; transport operations platform covering vehicle registries, drivers, dispatch boards, maintenance, and fuel logs.</p>
       <img src="https://img.shields.io/badge/JavaScript-18181b?style=flat-square" alt="JavaScript" />
       <img src="https://img.shields.io/badge/Full_Stack-18181b?style=flat-square" alt="Full Stack" />
-      <img src="https://img.shields.io/badge/Operations-18181b?style=flat-square" alt="Operations" />
+      <img src="https://img.shields.io/badge/Logistics-18181b?style=flat-square" alt="Logistics" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/Restaurant-POS-System---Insights-Local-Machine">AI Restaurant Copilot</a></h4>
-      <p>Hospitality intelligence platform combining revenue optimization, voice-based order taking, and POS order workflows.</p>
+      <p>Hospitality intelligence platform combining voice-assisted order taking, POS workflows, and revenue optimization insights.</p>
       <img src="https://img.shields.io/badge/TypeScript-18181b?style=flat-square" alt="TypeScript" />
       <img src="https://img.shields.io/badge/Voice_AI-18181b?style=flat-square" alt="Voice AI" />
       <img src="https://img.shields.io/badge/POS-18181b?style=flat-square" alt="POS" />
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/nse-equities-ai-predictor">Equity·AI Pro</a></h4>
-      <p>Machine learning decision-support and next-day close price forecasting system for National Stock Exchange (NSE) equities.</p>
+      <p>Machine learning decision-support system for National Stock Exchange (NSE) equities with next-day close price forecasting.</p>
       <img src="https://img.shields.io/badge/Python-18181b?style=flat-square" alt="Python" />
       <img src="https://img.shields.io/badge/Scikit--Learn-18181b?style=flat-square" alt="Scikit-Learn" />
       <img src="https://img.shields.io/badge/Streamlit-18181b?style=flat-square" alt="Streamlit" />
@@ -100,14 +128,14 @@
   <tr>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/LifeOs-Mobile">LifeOS Mobile</a></h4>
-      <p>Native Android productivity suite with tasks, alarms, goals, habit streaks, and a multi-calendar Panchang engine.</p>
+      <p>Native Android productivity suite with tasks, recurring alarms, goals, habit streaks, and a multi-calendar Panchang engine.</p>
       <img src="https://img.shields.io/badge/Kotlin-18181b?style=flat-square" alt="Kotlin" />
       <img src="https://img.shields.io/badge/Jetpack_Compose-18181b?style=flat-square" alt="Jetpack Compose" />
       <img src="https://img.shields.io/badge/Android-18181b?style=flat-square" alt="Android" />
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/espelho-07/Meeting-Of-Minutes">Meeting-Of-Minutes</a></h4>
-      <p>Structured Minutes of Meeting tracking system engineered with a robust .NET / C# backend architecture.</p>
+      <p>Enterprise Minutes of Meeting management system engineered with a structured .NET / C# backend architecture.</p>
       <img src="https://img.shields.io/badge/C%23-18181b?style=flat-square" alt="C#" />
       <img src="https://img.shields.io/badge/.NET-18181b?style=flat-square" alt=".NET" />
       <img src="https://img.shields.io/badge/Backend-18181b?style=flat-square" alt="Backend" />
@@ -115,28 +143,28 @@
   </tr>
 </table>
 
-<p align="right"><sub><a href="https://github.com/espelho-07?tab=repositories">View all repositories →</a></sub></p>
+<p align="right"><sub><a href="https://github.com/espelho-07?tab=repositories">Browse all public repositories →</a></sub></p>
 
 ---
 
-### Core Stack
+### Technical Stack
 
 <p align="left">
   <img
     src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,nodejs,express,mongodb,mysql,dotnet,cs,dart,flutter,kotlin,python,c,cpp,git,github,vscode,figma&theme=dark&perline=11"
-    alt="Tech stack icons"
+    alt="Technical stack icons"
   />
 </p>
 
-| Domain | Technologies |
+| Layer | Technologies |
 | :--- | :--- |
-| **Web & APIs** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, .NET / C#, MongoDB, MySQL |
-| **Mobile** | Flutter (Dart), Kotlin, Jetpack Compose, Offline-First & P2P Sync |
-| **AI, Data & Core** | Python, Jupyter, Scikit-Learn, Streamlit, C, C++, Data Structures |
+| **Web & APIs** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Express, REST APIs, .NET / C#, MongoDB, MySQL |
+| **Mobile & Offline-First** | Flutter (Dart), Kotlin, Jetpack Compose, Android, Local Storage, P2P & QR Sync |
+| **AI, Data & Core CS** | Python, Jupyter, Scikit-Learn, Streamlit, C, C++, Data Structures & Algorithms, Git |
 
 ---
 
-### Activity
+### Activity & Telemetry
 
 <div align="center">
   <a href="https://github.com/espelho-07">
@@ -159,7 +187,7 @@
 
 <div align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=espelho-07&bg_color=09090b&color=a1a1aa&line=fafafa&point=fafafa&area=true&area_color=27272a&hide_border=true&radius=6&height=260"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=espelho-07&bg_color=09090b&color=a1a1aa&line=fafafa&point=fafafa&area=true&area_color=27272a&hide_border=true&radius=6&height=250"
     alt="Contribution Activity Graph"
     width="100%"
   />
@@ -177,20 +205,20 @@
 
 ---
 
-### Principles
+### Engineering Principles
 
 ```text
-01. Execution > Perfection.
-02. Learn by shipping real systems, not chasing tutorials.
-03. Use AI as leverage to build faster and think clearer.
-04. Keep systems simple, offline-capable, and dependable.
+01. Ship real software over tutorial loops.
+02. Favor clarity, reliability, and clean architecture.
+03. Use AI as engineering leverage, never as a crutch.
+04. Build for edge cases: offline, latency, and real users.
 ```
 
 ---
 
 ### Connect
 
-<p align="left">
+<p align="center">
   <a href="https://darpanparmar.me">
     <img src="https://img.shields.io/badge/Portfolio-darpanparmar.me-18181b?style=flat-square&logo=googlechrome&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Portfolio" />
   </a>
@@ -210,6 +238,8 @@
 
 <br>
 
-<p align="center">
-  <sub>Minimal Editorial · Built by Darpan Parmar · Updated via GitHub Actions</sub>
-</p>
+<img
+  src="https://capsule-render.vercel.app/api?type=rect&color=09090b&height=36&section=footer&text=Darpan%20Parmar%20%C2%B7%20Darshan%20University&fontSize=11&fontColor=71717a&fontAlignY=52"
+  alt="Footer"
+  width="100%"
+/>
