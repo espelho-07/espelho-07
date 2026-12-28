@@ -1,35 +1,36 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img" aria-label="Darpan Parmar — Full-Stack, Mobile &amp; Applied AI Engineer">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="286" viewBox="0 0 800 286" role="img" aria-label="Darpan Parmar — Full-Stack, Mobile &amp; Applied AI Engineer">
   <defs>
     <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="1" fill="#27272a" opacity="0.6" />
     </pattern>
     <radialGradient id="topGlow" cx="50%" cy="0%" r="75%">
-      <stop offset="0%" stop-color="#27272a" stop-opacity="0.5" />
+      <stop offset="0%" stop-color="#27272a" stop-opacity="0.55" />
       <stop offset="100%" stop-color="#09090b" stop-opacity="0" />
     </radialGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="879" height="247" rx="14" fill="#09090b" stroke="#27272a" />
-  <rect x="1" y="1" width="878" height="246" rx="13" fill="url(#dotGrid)" />
-  <rect x="1" y="1" width="878" height="246" rx="13" fill="url(#topGlow)" />
+  <rect x="0.5" y="0.5" width="799" height="285" rx="16" fill="#09090b" stroke="#27272a" />
+  <rect x="1" y="1" width="798" height="284" rx="15" fill="url(#dotGrid)" />
+  <rect x="1" y="1" width="798" height="284" rx="15" fill="url(#topGlow)" />
 
   <!-- Eyebrow -->
-  <text x="40" y="54" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500" letter-spacing="0.8">DARSHAN UNIVERSITY · 3RD-YEAR B.TECH CSE · INDIA</text>
+  <text x="36" y="52" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="500" letter-spacing="0.4">DARSHAN UNIVERSITY · 3RD-YEAR B.TECH CSE</text>
 
   <!-- Availability pill -->
-  <g transform="translate(568, 32)">
-    <rect width="272" height="34" rx="17" fill="#101013" stroke="#27272a" />
-    <circle cx="18" cy="17" r="4.5" fill="#fafafa" />
-    <text x="32" y="21.5" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="500">Available for internships &amp; collabs</text>
+  <g transform="translate(526, 28)">
+    <rect width="238" height="36" rx="18" fill="#101013" stroke="#27272a" />
+    <circle cx="18" cy="18" r="4.5" fill="#fafafa" />
+    <text x="32" y="23" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="500">Open to internships &amp; build</text>
   </g>
 
   <!-- Name -->
-  <text x="40" y="128" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.6">Darpan Parmar</text>
+  <text x="36" y="138" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1.8">Darpan Parmar</text>
 
   <!-- Subtitle -->
-  <text x="40" y="168" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="19" font-weight="400">Full-Stack, Mobile &amp; Applied AI Engineer — shipping real software end-to-end.</text>
+  <text x="36" y="182" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="400">Full-Stack, Mobile &amp; Applied AI Engineer</text>
+  <text x="36" y="209" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="16" font-weight="400">Building and shipping practical, offline-first software end-to-end.</text>
 
   <!-- Bottom metadata strip -->
-  <line x1="40" y1="196" x2="840" y2="196" stroke="#222227" />
-  <text x="40" y="224" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">@espelho-07  ·  2,186 contributions (12m)  ·  64 repos  ·  35d peak streak</text>
-  <text x="840" y="224" text-anchor="end" fill="#d4d4d8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="500">darpanparmar.me</text>
+  <line x1="36" y1="230" x2="764" y2="230" stroke="#222227" />
+  <text x="36" y="260" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5">@espelho-07  ·  2,186 contributions  ·  64 repos  ·  35d peak</text>
+  <text x="764" y="260" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600">darpanparmar.me</text>
 </svg>

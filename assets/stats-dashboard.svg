@@ -1,52 +1,52 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="368" viewBox="0 0 880 368" role="img" aria-label="GitHub Activity, Streak, and Language Metrics">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="422" viewBox="0 0 800 422" role="img" aria-label="GitHub Activity, Streak, and Language Metrics">
   <defs>
     <clipPath id="langBarClip">
-      <rect x="32" y="266" width="816" height="12" rx="6" />
+      <rect x="28" y="302" width="744" height="15" rx="7.5" />
     </clipPath>
   </defs>
 
-  <!-- Card 1: Contributions & Impact -->
-  <rect x="0.5" y="0.5" width="430" height="190" rx="14" fill="#101013" stroke="#27272a" />
-  <text x="28" y="36" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="1">CONTRIBUTIONS · 12M</text>
-  <text x="28" y="88" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="-1.2">2,186</text>
-  <line x1="28" y1="108" x2="402" y2="108" stroke="#222227" />
+  <!-- Card 1: Contributions -->
+  <rect x="0.5" y="0.5" width="391" height="222" rx="16" fill="#101013" stroke="#27272a" />
+  <text x="26" y="38" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.8">CONTRIBUTIONS · 12M</text>
+  <text x="26" y="98" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-1.4">2,186</text>
+  <line x1="26" y1="118" x2="365" y2="118" stroke="#222227" />
 
-  <text x="28" y="132" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">Public commits</text>
-  <text x="28" y="156" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="600">328</text>
+  <text x="26" y="146" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Public</text>
+  <text x="26" y="174" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700">328</text>
 
-  <text x="166" y="132" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">Private activity</text>
-  <text x="166" y="156" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="600">1,829</text>
+  <text x="142" y="146" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Private</text>
+  <text x="142" y="174" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700">1,829</text>
 
-  <text x="308" y="132" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13">Repos / Stars</text>
-  <text x="308" y="156" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="17" font-weight="600">64 <tspan fill="#a1a1aa" font-weight="400">/</tspan> 27</text>
+  <text x="268" y="146" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14">Repos/Stars</text>
+  <text x="268" y="174" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="20" font-weight="700">64/27</text>
 
-  <text x="28" y="178" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">31 public · 33 private owned repositories</text>
+  <text x="26" y="204" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13">31 public · 33 private repos</text>
 
-  <!-- Card 2: Streak & Consistency -->
-  <rect x="449.5" y="0.5" width="430" height="190" rx="14" fill="#101013" stroke="#27272a" />
-  <text x="478" y="36" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="1">CONSISTENCY &amp; STREAK</text>
+  <!-- Card 2: Streak -->
+  <rect x="408.5" y="0.5" width="391" height="222" rx="16" fill="#101013" stroke="#27272a" />
+  <text x="434" y="38" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.8">CONSISTENCY &amp; STREAK</text>
 
-  <g transform="translate(546, 114)">
-    <circle cx="0" cy="0" r="48" fill="none" stroke="#222227" stroke-width="9" />
-    <circle cx="0" cy="0" r="48" fill="none" stroke="#fafafa" stroke-width="9" stroke-linecap="round"
-            stroke-dasharray="34.5 301.6" transform="rotate(-90)" />
-    <text x="0" y="6" text-anchor="middle" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="700">4d</text>
-    <text x="0" y="24" text-anchor="middle" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">CURRENT</text>
+  <g transform="translate(502, 130)">
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#222227" stroke-width="10" />
+    <circle cx="0" cy="0" r="52" fill="none" stroke="#fafafa" stroke-width="10" stroke-linecap="round"
+            stroke-dasharray="39.2 326.7" transform="rotate(-90)" />
+    <text x="0" y="7" text-anchor="middle" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="32" font-weight="700">4d</text>
+    <text x="0" y="26" text-anchor="middle" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600">NOW</text>
   </g>
 
-  <text x="640" y="92" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">Longest streak</text>
-  <text x="640" y="126" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="700">35 <tspan fill="#d4d4d8" font-size="17" font-weight="400">days</tspan></text>
-  <text x="640" y="158" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="13.5">Pull requests: <tspan fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="600">9</tspan></text>
+  <text x="594" y="102" fill="#a1a1aa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="14.5">Longest streak</text>
+  <text x="594" y="142" fill="#fafafa" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="700">35 <tspan fill="#e4e4e7" font-size="19" font-weight="400">days</tspan></text>
+  <text x="594" y="182" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">Pull requests: <tspan fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-weight="700">9</tspan></text>
 
   <!-- Card 3: Full-width Languages -->
-  <rect x="0.5" y="208.5" width="879" height="159" rx="14" fill="#101013" stroke="#27272a" />
-  <text x="32" y="244" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" letter-spacing="1">TOP LANGUAGES · BY CODE VOLUME</text>
-  <text x="848" y="244" text-anchor="end" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">64 owned non-fork repos</text>
+  <rect x="0.5" y="240.5" width="799" height="181" rx="16" fill="#101013" stroke="#27272a" />
+  <text x="28" y="278" fill="#a1a1aa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600" letter-spacing="0.8">TOP LANGUAGES · BY CODE VOLUME</text>
+  <text x="772" y="278" text-anchor="end" fill="#e4e4e7" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5">64 owned repos</text>
 
-  <rect x="32" y="266" width="816" height="12" rx="6" fill="#222227" />
+  <rect x="28" y="302" width="744" height="15" rx="7.5" fill="#222227" />
   <g clip-path="url(#langBarClip)">
-    <rect x="32.0" y="266" width="461.7" height="12" fill="#fafafa" /><rect x="493.7" y="266" width="110.8" height="12" fill="#d4d4d8" /><rect x="604.5" y="266" width="105.6" height="12" fill="#a1a1aa" /><rect x="710.1" y="266" width="83.8" height="12" fill="#71717a" /><rect x="793.9" y="266" width="28.8" height="12" fill="#52525b" /><rect x="822.7" y="266" width="25.3" height="12" fill="#3f3f46" />
+    <rect x="28.0" y="302" width="420.9" height="15" fill="#fafafa" /><rect x="448.9" y="302" width="101.1" height="15" fill="#d4d4d8" /><rect x="550.0" y="302" width="96.3" height="15" fill="#a1a1aa" /><rect x="646.3" y="302" width="76.4" height="15" fill="#71717a" /><rect x="722.7" y="302" width="26.3" height="15" fill="#52525b" /><rect x="748.9" y="302" width="23.1" height="15" fill="#3f3f46" />
   </g>
 
-  <circle cx="38" cy="307.5" r="5" fill="#fafafa" /><text x="52" y="312" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">TypeScript</text><text x="268" y="312" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600">52.9%</text><circle cx="316" cy="307.5" r="5" fill="#d4d4d8" /><text x="330" y="312" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">JavaScript</text><text x="546" y="312" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600">12.7%</text><circle cx="594" cy="307.5" r="5" fill="#a1a1aa" /><text x="608" y="312" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">Dart</text><text x="824" y="312" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600">12.1%</text><circle cx="38" cy="339.5" r="5" fill="#71717a" /><text x="52" y="344" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">C#</text><text x="268" y="344" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600">9.6%</text><circle cx="316" cy="339.5" r="5" fill="#52525b" /><text x="330" y="344" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">HTML</text><text x="546" y="344" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600">3.3%</text><circle cx="594" cy="339.5" r="5" fill="#3f3f46" /><text x="608" y="344" fill="#d4d4d8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15">ASP.NET</text><text x="824" y="344" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="600">2.9%</text>
+  <circle cx="35" cy="350.5" r="6" fill="#fafafa" /><text x="50" y="356" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">TypeScript</text><text x="250" y="356" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16.5" font-weight="700">52.9%</text><circle cx="287" cy="350.5" r="6" fill="#d4d4d8" /><text x="302" y="356" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">JavaScript</text><text x="502" y="356" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16.5" font-weight="700">12.7%</text><circle cx="539" cy="350.5" r="6" fill="#a1a1aa" /><text x="554" y="356" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">Dart</text><text x="754" y="356" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16.5" font-weight="700">12.1%</text><circle cx="35" cy="388.5" r="6" fill="#71717a" /><text x="50" y="394" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">C#</text><text x="250" y="394" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16.5" font-weight="700">9.6%</text><circle cx="287" cy="388.5" r="6" fill="#52525b" /><text x="302" y="394" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">HTML</text><text x="502" y="394" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16.5" font-weight="700">3.3%</text><circle cx="539" cy="388.5" r="6" fill="#3f3f46" /><text x="554" y="394" fill="#e4e4e7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="17" font-weight="500">ASP.NET</text><text x="754" y="394" text-anchor="end" fill="#fafafa" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16.5" font-weight="700">2.9%</text>
 </svg>
