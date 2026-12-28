@@ -1,9 +1,7 @@
 <div align="center">
 
 <!-- SELF-HOSTED HERO BANNER (ZERO THIRD-PARTY DOWNTIME) -->
-<a href="https://darpanparmar.me">
-  <img src="./assets/hero.svg" alt="Darpan Parmar — Full-Stack, Mobile &amp; Applied AI Engineer" width="100%" />
-</a>
+<a href="https://darpanparmar.me"><img src="./assets/hero.svg" alt="Darpan Parmar — Full-Stack, Mobile &amp; Applied AI Engineer" width="100%" /></a>
 
 <br><br>
 
@@ -193,21 +191,13 @@
 ### Connect
 
 <p align="center">
-  <a href="https://darpanparmar.me">
-    <img src="https://img.shields.io/badge/Portfolio-darpanparmar.me-18181b?style=flat-square&logo=googlechrome&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Portfolio" />
-  </a>
+  <a href="https://darpanparmar.me"><img src="https://img.shields.io/badge/Portfolio-darpanparmar.me-18181b?style=flat-square&logo=googlechrome&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Portfolio" /></a>
   &nbsp;
-  <a href="https://www.linkedin.com/in/darpan-parmar-844a52321">
-    <img src="https://img.shields.io/badge/LinkedIn-darpan--parmar-18181b?style=flat-square&logo=linkedin&logoColor=fafafa&labelColor=09090b&color=27272a" alt="LinkedIn" />
-  </a>
+  <a href="https://www.linkedin.com/in/darpan-parmar-844a52321"><img src="https://img.shields.io/badge/LinkedIn-darpan--parmar-18181b?style=flat-square&logo=linkedin&logoColor=fafafa&labelColor=09090b&color=27272a" alt="LinkedIn" /></a>
   &nbsp;
-  <a href="mailto:darpanparmar1707@gmail.com">
-    <img src="https://img.shields.io/badge/Email-darpanparmar1707%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Email" />
-  </a>
+  <a href="mailto:darpanparmar1707@gmail.com"><img src="https://img.shields.io/badge/Email-darpanparmar1707%40gmail.com-18181b?style=flat-square&logo=gmail&logoColor=fafafa&labelColor=09090b&color=27272a" alt="Email" /></a>
   &nbsp;
-  <a href="https://github.com/espelho-07">
-    <img src="https://img.shields.io/badge/GitHub-espelho--07-18181b?style=flat-square&logo=github&logoColor=fafafa&labelColor=09090b&color=27272a" alt="GitHub" />
-  </a>
+  <a href="https://github.com/espelho-07"><img src="https://img.shields.io/badge/GitHub-espelho--07-18181b?style=flat-square&logo=github&logoColor=fafafa&labelColor=09090b&color=27272a" alt="GitHub" /></a>
 </p>
 
 <br>
